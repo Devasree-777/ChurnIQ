@@ -1,0 +1,10 @@
+Industry,Model,Accuracy,Precision,Recall,F1 Score,ROC AUC
+Telecom,Logistic Regression,80.55,65.72,55.88,60.4,84.21
+Telecom,Decision Tree,72.11,47.55,49.2,48.36,64.77
+Telecom,Random Forest,78.64,62.54,48.66,54.74,81.85
+E-commerce,Logistic Regression,92.08,82.69,81.13,81.9,97.1
+E-commerce,Decision Tree,82.92,61.11,62.26,61.68,75.52
+E-commerce,Random Forest,92.5,88.89,75.47,81.63,96.38
+Banking,Logistic Regression,80.8,58.91,18.67,28.36,77.48
+Banking,Decision Tree,79.45,49.54,53.07,51.25,69.63
+Banking,Random Forest,85.75,76.29,43.49,55.4,84.64
