@@ -715,6 +715,38 @@ st.markdown(
     footer, #MainMenu {
         visibility: hidden;
     }
+    /* FIX TEXT VISIBILITY */
+
+.stApp p,
+.stApp span,
+.stApp label,
+.stApp li,
+.stApp .stMarkdown {
+    color: #243047;
+}
+
+[data-testid="stWidgetLabel"],
+[data-testid="stWidgetLabel"] p {
+    color: #243047 !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+.js-plotly-plot .gtitle,
+.js-plotly-plot .xtick text,
+.js-plotly-plot .ytick text,
+.js-plotly-plot .xtitle,
+.js-plotly-plot .ytitle,
+.js-plotly-plot .legendtext {
+    fill: #243047 !important;
+    color: #243047 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stCaptionContainer"] {
+    color: #475569 !important;
+    opacity: 1 !important;
+}
     </style>
     """,
     unsafe_allow_html=True,
@@ -730,7 +762,7 @@ if not st.session_state.authenticated:
 
     st.markdown(
         """
-        <style>
+        
         [data-testid="stSidebar"],
         [data-testid="collapsedControl"] {
             display: none;
@@ -755,7 +787,7 @@ if not st.session_state.authenticated:
             font-family: 'Manrope', sans-serif;
             font-size: 2.4rem;
             font-weight: 800;
-            color: white;
+           <style> color: white;
             text-align: center;
             margin-top: 6vh;
         }
