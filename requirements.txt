@@ -1,10 +1,11 @@
 
 streamlit
 pandas
-numpy
+numpy==2.5.5
 matplotlib
 seaborn
-scikit-learn
+scikit-learn==1.9.1
+scipy==1.18.1
 plotly
 shap
-joblib
+joblib==1.6.0
