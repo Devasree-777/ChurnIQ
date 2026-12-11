@@ -776,6 +776,67 @@ if not st.session_state.authenticated:
             font-size: 0.85rem;
             margin-top: 1rem;
         }
+
+/* ===== ChurnIQ: Improve text visibility ===== */
+
+/* Main application text */
+.stApp,
+.stApp p,
+.stApp span,
+.stApp li {
+    color: #263247;
+}
+
+/* Main headings */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4 {
+    color: #172554 !important;
+    font-weight: 700 !important;
+}
+
+/* Descriptions and captions */
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #475569 !important;
+}
+
+/* Input labels */
+.stApp label,
+.stApp [data-testid="stWidgetLabel"] p {
+    color: #1E293B !important;
+    font-weight: 600 !important;
+}
+
+/* Metrics */
+[data-testid="stMetricLabel"] {
+    color: #334155 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #172554 !important;
+    font-weight: 700 !important;
+}
+
+/* Plotly chart titles, axis labels and legends */
+.js-plotly-plot .plotly .gtitle,
+.js-plotly-plot .plotly .xtitle,
+.js-plotly-plot .plotly .ytitle,
+.js-plotly-plot .plotly .xtick text,
+.js-plotly-plot .plotly .ytick text,
+.js-plotly-plot .plotly .legend text,
+.js-plotly-plot .plotly .infolayer text {
+    fill: #263247 !important;
+    color: #263247 !important;
+}
+
+/* Sidebar text */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #F8FAFC !important;
+}
+
         </style>
         """,
         unsafe_allow_html=True,
